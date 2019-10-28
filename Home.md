@@ -1,0 +1,10 @@
+# Matrix Calculator In Python
+ We can calculate the 3x3 matrix using this calculator. it will accept only negative or positive values. This calculator looks like this.
+
+### Matrix Calculator
+![Calculator](https://lh3.googleusercontent.com/yDNk6tFet2lvHA-V9z9BwG8jF0OjbCxQ3braIr8Kc4_POTwfTLk-N1E2YCLUrpVvvLhQOTjmh8GQey1jJ_BIEg7ajT71S13rI2ULIPgJMdX6LwHCkmkKjl8C_I9auDjjMaNlHqBAgheNNVn6tjXstfB4RDtJB4_jEJVIb92i_okHMv80WSD0BW0zK0klEN0Zd2Gf-LnW5isfYg8kcREGFP3kNAG77BKuKjti4YdmnhwKusnYxUBYaQZCJ3n1HXt05L32DlmtLNblP59Bisns-EP7oym9BXhp8KcEbZIn4AyhKTSn4pEIV5hlWicRE7Z_kkacB8-pKJ-cG1wVO5rlJhkyNZTTwzLh0UUEP80OAd8RTaMZ7HO7L_IUP9e5y1FDI3Vm66fiiFFMf5v48oGPLWWSSSWvqro1KcQfycB6nE1b7a60VTIoO_cPErsdwrLvxors3tB2vkv5ckEANd2Sbpt9_kCK_Tc-ajTxWtnm1sXHXyU5eWffAhGmnp6wOZG4eF1T4u9-eaCMJqs1WkvVhChPvsXbWRtzI9jsLY66ZQBy-Lm_czGp19BlKwIFIGBCSB83HETk0ARexITAVyTNHJ2G8DxNe7yOmEUJ2mVzuYvGe3e7xp-F_DP8qvE=w1366-h657)
+
+* Developed By: Harvindar Singh
+* Official Website: [Brightgoal](https://www.brightgoal.in)
+* Contact: 9140417112
+* Email: brightgoal994@gmail.com
